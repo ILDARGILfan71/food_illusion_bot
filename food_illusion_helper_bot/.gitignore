@@ -1,0 +1,4 @@
+debug_*.py
+*_backup.py
+*.txt
+data/
