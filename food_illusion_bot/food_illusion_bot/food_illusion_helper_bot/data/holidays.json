@@ -1,0 +1,23 @@
+{
+  "2026-02-14": {
+    "name": "День святого Валентина",
+    "type": "major",
+    "theme": "love",
+    "greeting": "С Днём влюблённых",
+    "food_pair": ["клубника", "сердце"]
+  },
+  "2026-03-08": {
+    "name": "Международный женский день",
+    "type": "major",
+    "theme": "flowers",
+    "greeting": "С 8 Марта",
+    "food_pair": ["цветная капуста", "букет"]
+  },
+  "birthday": {
+    "name": "День рождения",
+    "type": "personal",
+    "theme": "celebration",
+    "greeting": "С Днём рождения",
+    "food_pair": ["торт", "свечи"]
+  }
+}

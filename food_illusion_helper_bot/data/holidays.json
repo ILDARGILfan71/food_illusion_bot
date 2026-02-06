@@ -1,0 +1,182 @@
+{
+  "2026-01-01": {
+    "name": "Новый год",
+    "type": "major",
+    "theme": "celebration",
+    "greeting": "С Новым годом",
+    "food_pair": ["мандарин", "ёлка"],
+    "prompt_details": "orange segments transform into Christmas tree with edible ornaments snow sparkling lights champagne bubbles fireworks midnight countdown",
+    "symbolism": "Мандарин - символ солнца и богатства, ёлка - вечная жизнь, украшения - мечты и желания"
+  },
+  "2026-01-07": {
+    "name": "Рождество",
+    "type": "religious",
+    "theme": "spiritual",
+    "greeting": "С Рождеством",
+    "food_pair": ["кутья", "звезда"],
+    "prompt_details": "wheat grains poppy seeds honey transform into Bethlehem star with golden glow church candles winter night sky magical atmosphere",
+    "symbolism": "Кутья - единство живых и усопших, звезда - Вифлеемская звезда, мёд - сладость вечной жизни"
+  },
+  "2026-01-25": {
+    "name": "Татьянин день",
+    "type": "student",
+    "theme": "education",
+    "greeting": "С Татьяниным днём",
+    "food_pair": ["мёд", "книга"],
+    "prompt_details": "honeycomb transforms into ancient book with golden letters university seal students celebrating academic scrolls parchment texture",
+    "symbolism": "Мёд - сладость знаний, книга - мудрость, университетская печать - традиции образования"
+  },
+  "2026-02-23": {
+    "name": "День защитника Отечества",
+    "type": "patriotic",
+    "theme": "military",
+    "greeting": "С 23 Февраля",
+    "food_pair": ["гречка", "танк"],
+    "prompt_details": "buckwheat grains assemble into miniature tank with military camouflage star insignia parade march sound effects patriotic colors",
+    "symbolism": "Гречка - солдатская каша, танк - военная мощь, звезда - символ армии"
+  },
+  "2026-03-08": {
+    "name": "Международный женский день",
+    "type": "major",
+    "theme": "flowers",
+    "greeting": "С 8 Марта",
+    "food_pair": ["цветная капуста", "букет"],
+    "prompt_details": "cauliflower florets transform into bouquet of mimosa flowers with yellow pollen sparkling dewdrops elegant ribbon spring breeze",
+    "symbolism": "Цветная капуста - нежность, мимоза - традиционный символ 8 марта, лента - изящество"
+  },
+  "2026-04-12": {
+    "name": "День космонавтики",
+    "type": "space",
+    "theme": "cosmic",
+    "greeting": "С Днём космонавтики",
+    "food_pair": ["хлеб", "ракета"],
+    "prompt_details": "bread crust transforms into rocket ship with flame exhaust stars galaxies orbiting planets Yuri Gagarin silhouette",
+    "symbolism": "Хлеб - основа жизни на Земле, ракета - прорыв в космос, Гагарин - первый человек в космосе"
+  },
+  "2026-05-01": {
+    "name": "Праздник Весны и Труда",
+    "type": "spring",
+    "theme": "labor",
+    "greeting": "С 1 Мая",
+    "food_pair": ["зелень", "инструменты"],
+    "prompt_details": "fresh herbs (parsley dill) transform into garden tools (rake shovel) with soil particles growing plants spring revival nature awakening",
+    "symbolism": "Зелень - возрождение природы, инструменты - труд, почва - плодородие и рост"
+  },
+  "2026-05-09": {
+    "name": "День Победы",
+    "type": "victory",
+    "theme": "patriotic",
+    "greeting": "С Днём Победы",
+    "food_pair": ["георгиевская лента", "салют"],
+    "prompt_details": "orange-black striped candy transforms into St. George ribbon that explodes into victory fireworks eternal flame soldier silhouette historical footage overlay",
+    "symbolism": "Георгиевская лента - символ победы, салют - триумф, вечный огонь - память о павших"
+  },
+  "2026-06-12": {
+    "name": "День России",
+    "type": "national",
+    "theme": "patriotic",
+    "greeting": "С Днём России",
+    "food_pair": ["ягоды", "герб"],
+    "prompt_details": "berries (strawberry raspberry blueberry) in white-blue-red arrangement transform into Russian coat of arms with double-headed eagle national ornaments",
+    "symbolism": "Ягоды триколор - цвета флага России, герб - государственность, орёл - мощь и единство"
+  },
+  "2026-06-28": {
+    "name": "День молодёжи",
+    "type": "youth",
+    "theme": "energy",
+    "greeting": "С Днём молодёжи",
+    "food_pair": ["газировка", "динамо-машина"],
+    "prompt_details": "fizzy drink bubbles transform into dynamo machine generating youth energy music notes sports equipment rainbow colors vibrant motion",
+    "symbolism": "Газировка - энергия молодости, динамо-машина - движение и прогресс, радуга - разнообразие талантов"
+  },
+  "2026-07-13": {
+    "name": "День рыбака",
+    "type": "professional",
+    "theme": "fishing",
+    "greeting": "С Днём рыбака",
+    "food_pair": ["рыба", "сеть"],
+    "prompt_details": "fish fillet transforms into fishing net with caught fish shimmering water surface boat silhouette sunrise over lake fishing rod",
+    "symbolism": "Рыба - добыча, сеть - труд рыбака, восход над озером - начало рабочего дня"
+  },
+  "2026-08-09": {
+    "name": "День физкультурника",
+    "type": "sports",
+    "theme": "athletic",
+    "greeting": "С Днём физкультурника",
+    "food_pair": ["спагетти", "гантели"],
+    "prompt_details": "spaghetti strands transform into dumbbells with metallic sheen sweat droplets motion lines sports stadium background cheering crowd",
+    "symbolism": "Спагетти - гибкость и сила, гантели - спортивные достижения, пот - труд и результат"
+  },
+  "2026-08-22": {
+    "name": "День флага России",
+    "type": "patriotic",
+    "theme": "flag",
+    "greeting": "С Днём флага",
+    "food_pair": ["триколор", "флаг"],
+    "prompt_details": "white cheese red bell pepper blueberry arrange into Russian flag that waves in wind historical moments overlay (Peter the Great modern Russia) fabric texture",
+    "symbolism": "Триколор из продуктов - съедобный флаг, развевающаяся ткань - живая история, Петр I - создатель флага"
+  },
+  "2026-09-01": {
+    "name": "День знаний",
+    "type": "education",
+    "theme": "school",
+    "greeting": "С 1 Сентября",
+    "food_pair": ["яблоко", "книга"],
+    "prompt_details": "red apple transforms into open textbook with mathematical formulas literary quotes school bell rings autumn leaves falling classroom chalkboard",
+    "symbolism": "Яблоко - традиционный подарок учителю, книга - знания, школьный звонок - начало учебного года"
+  },
+  "2026-11-16": {
+    "name": "День самбо",
+    "type": "sports",
+    "theme": "martial_arts",
+    "greeting": "С Днём самбо",
+    "food_pair": ["капуста", "кимоно"],
+    "prompt_details": "cabbage leaves transform into sambo kimono with belt martial arts stance motion blur dojo training mat Russian martial arts heritage",
+    "symbolism": "Капустные листья - гибкость бойца, кимоно - традиционная форма, пояс - уровень мастерства"
+  },
+  "2026-11-17": {
+    "name": "День студентов",
+    "type": "student",
+    "theme": "academic",
+    "greeting": "С Днём студентов",
+    "food_pair": ["кофе", "зачётка"],
+    "prompt_details": "coffee beans transform into student record book with 'A' grades night study session library books exam session youthful energy",
+    "symbolism": "Кофе - ночные подготовки, зачётка - успехи в учёбе, книги - источник знаний"
+  },
+  "2026-11-24": {
+    "name": "День матери",
+    "type": "family",
+    "theme": "maternal",
+    "greeting": "С Днём матери",
+    "food_pair": ["сердце", "руки"],
+    "prompt_details": "beetroot heart transforms into caring hands cradling baby family tree with generations maternal love warmth home comfort infinite care",
+    "symbolism": "Сердце из свёклы - любовь матери, руки - забота, семейное древо - поколения"
+  },
+  "birthday": {
+    "name": "День рождения",
+    "type": "personal",
+    "theme": "celebration",
+    "greeting": "С Днём рождения",
+    "food_pair": ["торт", "свечи"],
+    "prompt_details": "cake layers transform into birthday candles that ignite sparklers party confetti age number appears celebration balloons gifts unwrapping",
+    "symbolism": "Торт - сладость жизни, свечи - прожитые годы, подарки - внимание близких"
+  },
+  "anniversary": {
+    "name": "Годовщина",
+    "type": "personal",
+    "theme": "romance",
+    "greeting": "С годовщиной",
+    "food_pair": ["вино", "кольцо"],
+    "prompt_details": "wine transforms into wedding ring with diamond sparkle timeline of memories love heart fusion champagne toast romantic sunset years counter",
+    "symbolism": "Вино - выдержанные чувства, кольцо - вечность, бриллиант - прочность отношений"
+  },
+  "valentine": {
+    "name": "День святого Валентина",
+    "type": "romance",
+    "theme": "love",
+    "greeting": "С Днём влюблённых",
+    "food_pair": ["клубника", "сердце"],
+    "prompt_details": "strawberry halves fuse into beating heart with Cupid arrow rose petals romantic dinner candles love letter chocolate box",
+    "symbolism": "Клубника - страсть, сердце - любовь, стрела Амура - зарождение чувств"
+  }
+}

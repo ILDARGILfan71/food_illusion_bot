@@ -1,0 +1,65 @@
+{
+  "2026-02-14": {
+    "name": "День святого Валентина",
+    "type": "major",
+    "theme": "love",
+    "greeting": "С Днём влюблённых",
+    "food_pair": ["клубника", "сердце"]
+  },
+  "2026-03-08": {
+    "name": "Международный женский день",
+    "type": "major", 
+    "theme": "flowers",
+    "greeting": "С 8 Марта",
+    "food_pair": ["цветная капуста", "букет"]
+  },
+  "2026-12-31": {
+    "name": "Новый год",
+    "type": "major",
+    "theme": "celebration",
+    "greeting": "С Новым годом",
+    "food_pair": ["мандарин", "ёлка"]
+  },
+  "2026-01-01": {
+    "name": "Новый год",
+    "type": "major",
+    "theme": "celebration",
+    "greeting": "С Новым годом",
+    "food_pair": ["шампанское", "фейерверк"]
+  },
+  "2026-01-07": {
+    "name": "Рождество",
+    "type": "religious",
+    "theme": "celebration",
+    "greeting": "С Рождеством",
+    "food_pair": ["кутья", "звезда"]
+  },
+  "2026-02-23": {
+    "name": "День защитника Отечества",
+    "type": "national",
+    "theme": "patriotic",
+    "greeting": "С 23 Февраля",
+    "food_pair": ["гречка", "танк"]
+  },
+  "2026-05-09": {
+    "name": "День Победы",
+    "type": "national",
+    "theme": "victory",
+    "greeting": "С Днём Победы",
+    "food_pair": ["георгиевская лента", "салют"]
+  },
+  "birthday": {
+    "name": "День рождения",
+    "type": "personal",
+    "theme": "celebration",
+    "greeting": "С Днём рождения",
+    "food_pair": ["торт", "свечи"]
+  },
+  "anniversary": {
+    "name": "Годовщина",
+    "type": "personal",
+    "theme": "romance",
+    "greeting": "С годовщиной",
+    "food_pair": ["вино", "кольцо"]
+  }
+}

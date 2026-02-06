@@ -1,0 +1,16 @@
+{
+  "5120459778": {
+    "stats": {
+      "cards_created": 3,
+      "last_activity": "2026-02-06T11:56:57.194053",
+      "reminder_suggested": true
+    },
+    "reminders": {
+      "enabled": true,
+      "holidays": [
+        "holiday:2026-03-08"
+      ],
+      "days_before": 1
+    }
+  }
+}

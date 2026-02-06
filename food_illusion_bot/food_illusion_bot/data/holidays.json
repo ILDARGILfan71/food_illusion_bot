@@ -1,0 +1,512 @@
+{
+  "2026-01-01": {
+    "name": "С Новым годом!",
+    "type": "major",
+    "theme": "celebration",
+    "pairs": [
+      ["виноград", "шампанское", "🍾 Виноградное шампанское", "Виноградное шампанское", "grapes transform into champagne bottle → cork pops with confetti burst → bubbles form '2027' → steam explosion → final frame: white text 'С НОВЫМ ГОДОМ!' centered on plate"],
+      ["яблоко", "ёлочный шар", "🎄 Яблочный шар", "Яблочный шар", "apple glows with golden reflections → transforms into Christmas ornament with snowflakes → steam rises festive vibe → final frame: white text 'С НОВЫМ ГОДОМ!' centered on plate"],
+      ["морковь", "Дед Мороз", "🎅 Морковный Дед Мороз", "Морковный Дед Мороз", "carrot grows white beard from cream → red cap forms from beet slices → steam rises magical winter vibe → final frame: white text 'С НОВЫМ ГОДОМ!' centered on plate"],
+      ["огурец", "снеговик", "⛄ Огуречный снеговик", "Огуречный снеговик", "cucumber slices stack into snowman → coal eyes appear → carrot nose grows → steam rises winter joy → final frame: white text 'С НОВЫМ ГОДОМ!' centered on plate"]
+    ]
+  },
+  "2026-01-02": {
+    "name": "С днём оливье!",
+    "type": "major",
+    "theme": "salad",
+    "pairs": [
+      ["картошка", "оливье", "🥗 Картофельное оливье", "Картофельное оливье", "potato chunks mix with peas carrots → glossy mayonnaise pour → steam rises festive vibe → final frame: white text 'С ДНЁМ ОЛИВЬЕ!' centered on plate"],
+      ["яйцо", "майонез", "🥄 Яичный майонез", "Яичный майонез", "egg yolk swirls into creamy sauce → pours over salad → steam rises New Year aroma → final frame: white text 'С ДНЁМ ОЛИВЬЕ!' centered on plate"],
+      ["колбаса", "нарезка", "🥓 Колбасная нарезка", "Колбасная нарезка", "sausage slices arrange into festive pattern → steam rises holiday table vibe → final frame: white text 'С ДНЁМ ОЛИВЬЕ!' centered on plate"]
+    ]
+  },
+  "2026-01-03": {
+    "name": "С днём мандаринок!",
+    "type": "niche",
+    "theme": "citrus",
+    "channel_required": true,
+    "pairs": [
+      ["апельсин", "мандарин", "🍊 Апельсин-мандарин", "Апельсин-мандарин", "orange segments peel apart → transform into tangerine slices with glossy skin → steam rising citrus vibe → final frame: white text 'С ДНЁМ МАНДАРИНОК!' centered on plate"],
+      ["лимон", "мандарин", "🍊 Лимонный мандарин", "Лимонный мандарин", "lemon halves glow orange → segments separate → steam rises winter citrus aroma → final frame: white text 'С ДНЁМ МАНДАРИНОК!' centered on plate"],
+      ["грейпфрут", "мандарин", "🍊 Грейпфрутовый мандарин", "Грейпфрутовый мандарин", "grapefruit transforms into small tangerine → peel curls playfully → steam rises festive vibe → final frame: white text 'С ДНЁМ МАНДАРИНОК!' centered on plate"]
+    ]
+  },
+  "2026-01-09": {
+    "name": "С днём рождения Снеговика!",
+    "type": "niche",
+    "theme": "snowman",
+    "channel_required": true,
+    "pairs": [
+      ["редис", "снеговик", "⛄ Редисный снеговик", "Редисный снеговик", "radish spheres stack into snowman shape → coal eyes appear → carrot nose grows → steam rising winter vibe → final frame: white text 'С ДНЁМ РОЖДЕНИЯ СНЕГОВИКА!' centered on plate"],
+      ["творог", "снеговик", "⛄ Творожный снеговик", "Творожный снеговик", "cottage cheese forms smiling snowman → berry eyes → jam scarf → steam rising winter joy → final frame: white text 'С ДНЁМ РОЖДЕНИЯ СНЕГОВИКА!' centered on plate"],
+      ["картошка", "снеговик", "⛄ Картофельный снеговик", "Картофельный снеговик", "potato transforms into snowman with twig arms → coal buttons → steam rising playful vibe → final frame: white text 'С ДНЁМ РОЖДЕНИЯ СНЕГОВИКА!' centered on plate"]
+    ]
+  },
+  "2026-01-15": {
+    "name": "С днём горячей ванны!",
+    "type": "niche",
+    "theme": "relaxation",
+    "channel_required": true,
+    "pairs": [
+      ["сливки", "молочная пена", "🛁 Сливочная пена", "Сливочная пена", "cream swirls into bathtub foam → rose petals float → steam rises relaxation ASMR → final frame: white text 'С ДНЁМ ГОРЯЧЕЙ ВАННЫ!' centered on plate"],
+      ["молоко", "ванны", "🛁 Молочная ванна", "Молочная ванна", "milk pours into tub shape → bubbles form → steam rises soothing vibe → final frame: white text 'С ДНЁМ ГОРЯЧЕЙ ВАННЫ!' centered on plate"],
+      ["йогурт", "пена", "🛁 Йогуртовая пена", "Йогуртовая пена", "yogurt froths into luxurious foam → mint leaves float → steam rises spa vibe → final frame: white text 'С ДНЁМ ГОРЯЧЕЙ ВАННЫ!' centered on plate"]
+    ]
+  },
+  "2026-01-24": {
+    "name": "С днём рождения баночного пива!",
+    "type": "niche",
+    "theme": "beer",
+    "channel_required": true,
+    "pairs": [
+      ["квас", "пиво", "🍺 Квасное пиво", "Квасное пиво", "kvass liquid transforms into golden beer → foam head forms → bubbles rising slow-motion ASMR → final frame: white text 'С ДНЁМ РОЖДЕНИЯ БАНОЧНОГО ПИВА!' centered on plate"],
+      ["компот", "пиво", "🍺 Компотное пиво", "Компотное пиво", "compote darkens into amber beer → condensation forms on glass → steam rises pub vibe → final frame: white text 'С ДНЁМ РОЖДЕНИЯ БАНОЧНОГО ПИВА!' centered on plate"],
+      ["морс", "пиво", "🍺 Морсовое пиво", "Морсовое пиво", "berry mors transforms into craft beer → foam swirls → steam rises berry aroma → final frame: white text 'С ДНЁМ РОЖДЕНИЯ БАНОЧНОГО ПИВА!' centered on plate"]
+    ]
+  },
+  "2026-01-25": {
+    "name": "С днём счастливых снеговиков!",
+    "type": "niche",
+    "theme": "snowman",
+    "channel_required": true,
+    "pairs": [
+      ["творог", "снеговик", "⛄ Творожный снеговик", "Творожный снеговик", "cottage cheese forms smiling snowman → berry eyes → jam scarf → steam rising winter joy → final frame: white text 'С ДНЁМ СЧАСТЛИВЫХ СНЕГОВИКОВ!' centered on plate"],
+      ["морковь", "нос снеговика", "🥕 Морковный нос", "Морковный нос", "carrot glows as snowman nose → frost forms → steam rising playful vibe → final frame: white text 'С ДНЁМ СЧАСТЛИВЫХ СНЕГОВИКОВ!' centered on plate"],
+      ["капуста", "снеговик", "⛄ Капустный снеговик", "Капустный снеговик", "cabbage leaves form snowman body → snow texture appears → steam rising winter magic → final frame: white text 'С ДНЁМ СЧАСТЛИВЫХ СНЕГОВИКОВ!' centered on plate"]
+    ]
+  },
+  "2026-01-29": {
+    "name": "С днём пряничного домика!",
+    "type": "niche",
+    "theme": "gingerbread",
+    "channel_required": true,
+    "pairs": [
+      ["тесто", "пряник", "🏠 Пряничный домик", "Пряничный домик", "dough bakes into gingerbread house → candy windows glow → steam rises festive aroma → final frame: white text 'С ДНЁМ ПРЯНИЧНОГО ДОМИКА!' centered on plate"],
+      ["мёд", "пряник", "🍯 Медовый пряник", "Медовый пряник", "honey pours over dough → transforms into gingerbread → candy decorations appear → steam rising sweet vibe → final frame: white text 'С ДНЁМ ПРЯНИЧНОГО ДОМИКА!' centered on plate"],
+      ["корица", "пряник", "🏠 Коричный пряник", "Коричный пряник", "cinnamon swirls into gingerbread pattern → candy cane forms → steam rising Christmas magic → final frame: white text 'С ДНЁМ ПРЯНИЧНОГО ДОМИКА!' centered on plate"]
+    ]
+  },
+  "2026-01-30": {
+    "name": "С днём деда Мороза и Снегурки!",
+    "type": "niche",
+    "theme": "winter_fairytale",
+    "channel_required": true,
+    "pairs": [
+      ["морковь", "нос Деда Мороза", "🎅 Морковный нос", "Морковный нос", "carrot glows as Santa's nose → frost forms on beard → steam rising magical winter vibe → final frame: white text 'С ДНЁМ ДЕДА МОРОЗА И СНЕГУРКИ!' centered on plate"],
+      ["свёкла", "шуба Деда Мороза", "🧥 Свекольная шуба", "Свекольная шуба", "beet transforms into red fur coat → snowflakes land → steam rising festive magic → final frame: white text 'С ДНЁМ ДЕДА МОРОЗА И СНЕГУРКИ!' centered on plate"],
+      ["творог", "Снегурка", "👸 Творожная Снегурка", "Творожная Снегурка", "cottage cheese forms Snow Maiden dress → blue ribbons appear → steam rising winter tale vibe → final frame: white text 'С ДНЁМ ДЕДА МОРОЗА И СНЕГУРКИ!' centered on plate"]
+    ]
+  },
+  "2026-01-31": {
+    "name": "С днём рисования солнца на снегу!",
+    "type": "niche",
+    "theme": "sun_winter",
+    "channel_required": true,
+    "pairs": [
+      ["сыр", "солнце", "☀️ Сырное солнце", "Сырное солнце", "cheese melts into sun shape on snow → golden rays spread → steam rising hopeful winter vibe → final frame: white text 'С ДНЁМ РИСОВАНИЯ СОЛНЦА НА СНЕГУ!' centered on plate"],
+      ["яичница", "солнце", "☀️ Яичное солнце", "Яичное солнце", "fried egg transforms into sun on snow → yolk glows → steam rising winter hope → final frame: white text 'С ДНЁМ РИСОВАНИЯ СОЛНЦА НА СНЕГУ!' centered on plate"],
+      ["апельсин", "солнце", "☀️ Апельсиновое солнце", "Апельсиновое солнце", "orange slices form sun shape on snow → rays spread → steam rising warm winter vibe → final frame: white text 'С ДНЁМ РИСОВАНИЯ СОЛНЦА НА СНЕГУ!' centered on plate"]
+    ]
+  },
+  "2026-02-02": {
+    "name": "С днём «Ы»!",
+    "type": "niche",
+    "theme": "fun",
+    "channel_required": true,
+    "pairs": [
+      ["огурец", "буква ы", "Ы Огуречная «Ы»", "Огуречная Ы", "cucumber slices curl into Cyrillic letter 'Ы' with glossy surface → steam rising playful vibe → macro lens → final frame: white text 'С ДНЁМ «Ы»!' centered on plate"],
+      ["банан", "буква ы", "Ы Банановая «Ы»", "Банановая Ы", "banana peel curves into letter 'Ы' → glossy surface → steam rising fun vibe → final frame: white text 'С ДНЁМ «Ы»!' centered on plate"],
+      ["морковь", "буква ы", "Ы Морковная «Ы»", "Морковная Ы", "carrot slices form letter 'Ы' → orange glow → steam rising quirky vibe → final frame: white text 'С ДНЁМ «Ы»!' centered on plate"]
+    ]
+  },
+  "2026-02-09": {
+    "name": "С днём пиццы!",
+    "type": "major",
+    "theme": "pizza",
+    "pairs": [
+      ["помидор", "пицца", "🍕 Помидорная пицца", "Помидорная пицца", "tomato transforms into pizza base → cheese melts → pepperoni curls → steam rising Italian vibe → final frame: white text 'С ДНЁМ ПИЦЦЫ!' centered on plate"],
+      ["сыр", "пицца", "🍕 Сырная пицца", "Сырная пицца", "cheese stretches into pizza shape → tomato sauce swirls → basil leaves float → steam rising cheesy vibe → final frame: white text 'С ДНЁМ ПИЦЦЫ!' centered on plate"],
+      ["колбаса", "пицца", "🍕 Колбасная пицца", "Колбасная пицца", "sausage slices arrange on dough → cheese melts → steam rising street food vibe → final frame: white text 'С ДНЁМ ПИЦЦЫ!' centered on plate"],
+      ["хлеб", "пицца", "🍕 Хлебная пицца", "Хлебная пицца", "bread transforms into pizza crust → toppings appear → steam rising homemade vibe → final frame: white text 'С ДНЁМ ПИЦЦЫ!' centered on plate"]
+    ]
+  },
+  "2026-02-14": {
+    "name": "С днём влюблённых!",
+    "type": "major",
+    "theme": "love",
+    "pairs": [
+      ["клубника", "сердце", "❤️ Клубничное сердце", "С днём влюблённых!", "strawberry halves fuse into perfect red heart with glossy surface → steam rising like breath → romantic slow-motion ASMR → final frame: white text 'С ДНЁМ ВЛЮБЛЁННЫХ!' centered on plate"],
+      ["вишня", "сердце", "❤️ С днём влюблённых!", "Вишнёвое сердце", "cherry halves merge into glossy heart shape → juice dripping like tears of love → cinematic macro lens → final frame: white text 'С ДНЁМ ВЛЮБЛЁННЫХ!' centered on plate"],
+      ["малина", "роза", "🌹 С днём влюблённых!", "С днём влюблённых!", "raspberry clusters form rose bloom with dew drops glistening → gradient red petals → romantic lighting → final frame: white text 'С ДНЁМ ВЛЮБЛЁННЫХ!' centered on plate"],
+      ["арбуз", "валентинка", "💌 Арбузная валентинка", "Арбузная валентинка", "watermelon slice cuts into heart shape → black seeds form eyes → steam rising summer love vibe → final frame: white text 'С ДНЁМ ВЛЮБЛЁННЫХ!' centered on plate"],
+      ["персик", "объятия", "🤗 Персиковые объятия", "Персиковые объятия", "peach halves hug each other → fuzzy skin glows → steam rising warm affection vibe → final frame: white text 'С ДНЁМ ВЛЮБЛЁННЫХ!' centered on plate"]
+    ]
+  },
+  "2026-02-16": {
+    "name": "С днём валенок!",
+    "type": "niche",
+    "theme": "winter",
+    "channel_required": true,
+    "pairs": [
+      ["картошка", "валенок", "👢 Картофельный валенок", "Картофельный валенок", "potato transforms into felt boot shape → steam rises like warmth → cozy winter vibe → macro lens → final frame: white text 'С ДНЁМ ВАЛЕНКОК!' centered on plate"],
+      ["хлеб", "валенок", "👢 Хлебный валенок", "Хлебный валенок", "bread dough shapes into valenki → steam rises rustic vibe → final frame: white text 'С ДНЁМ ВАЛЕНКОК!' centered on plate"],
+      ["творог", "валенок", "👢 Творожный валенок", "Творожный валенок", "cottage cheese forms soft valenki shape → steam rises cozy vibe → final frame: white text 'С ДНЁМ ВАЛЕНКОК!' centered on plate"]
+    ]
+  },
+  "2026-02-18": {
+    "name": "С днём пельменей!",
+    "type": "major",
+    "theme": "dumplings",
+    "pairs": [
+      ["фарш", "пельмени", "🥟 Фаршевые пельмени", "Фаршевые пельмени", "minced meat wraps in dough → boils in pot → steam rises with dumpling dance ASMR → final frame: white text 'С ДНЁМ ПЕЛЬМЕНЕЙ!' centered on plate"],
+      ["капуста", "пельмени", "🥟 Капустные пельмени", "Капустные пельмени", "cabbage wraps into dumpling shape → boils → steam rises hearty vibe → final frame: white text 'С ДНЁМ ПЕЛЬМЕНЕЙ!' centered on plate"],
+      ["картошка", "пельмени", "🥟 Картофельные пельмени", "Картофельные пельмени", "potato dough forms dumplings → boils → steam rises comfort food vibe → final frame: white text 'С ДНЁМ ПЕЛЬМЕНЕЙ!' centered on plate"],
+      ["грибы", "пельмени", "🥟 Грибные пельмени", "Грибные пельмени", "mushroom filling wraps in dough → boils → steam rises forest aroma → final frame: white text 'С ДНЁМ ПЕЛЬМЕНЕЙ!' centered on plate"]
+    ]
+  },
+  "2026-02-23": {
+    "name": "С днём сражений подушками!",
+    "type": "niche",
+    "theme": "pillow_fight",
+    "channel_required": true,
+    "pairs": [
+      ["котлета", "подушка", "🛏️ Котлетная подушка", "Котлетная подушка", "meat patty puffs into pillow shape → feathers float → steam rises playful battle vibe → final frame: white text 'С ДНЁМ СРАЖЕНИЙ ПОДУШКАМИ!' centered on plate"],
+      ["творог", "подушка", "🛏️ Творожная подушка", "Творожная подушка", "cottage cheese forms soft pillow → steam rises cozy vibe → final frame: white text 'С ДНЁМ СРАЖЕНИЙ ПОДУШКАМИ!' centered on plate"],
+      ["хлеб", "подушка", "🛏️ Хлебная подушка", "Хлебная подушка", "bread transforms into pillow shape → steam rises soft vibe → final frame: white text 'С ДНЁМ СРАЖЕНИЙ ПОДУШКАМИ!' centered on plate"]
+    ]
+  },
+  "2026-03-01": {
+    "name": "С всемирным днём пива!",
+    "type": "major",
+    "theme": "beer",
+    "pairs": [
+      ["квас", "пиво", "🍺 Квасное пиво", "Квасное пиво", "kvass liquid transforms into golden beer → foam head forms → bubbles rising slow-motion ASMR → final frame: white text 'С ВСЕМИРНЫМ ДНЁМ ПИВА!' centered on plate"],
+      ["компот", "пиво", "🍺 Компотное пиво", "Компотное пиво", "compote darkens into amber beer → condensation forms on glass → steam rises pub vibe → final frame: white text 'С ВСЕМИРНЫМ ДНЁМ ПИВА!' centered on plate"],
+      ["морс", "пиво", "🍺 Морсовое пиво", "Морсовое пиво", "berry mors transforms into craft beer → foam swirls → steam rises berry aroma → final frame: white text 'С ВСЕМИРНЫМ ДНЁМ ПИВА!' centered on plate"],
+      ["ряженка", "пиво", "🍺 Ряженковое пиво", "Ряженковое пиво", "baked milk transforms into dark beer → foam head → steam rises nostalgic vibe → final frame: white text 'С ВСЕМИРНЫМ ДНЁМ ПИВА!' centered on plate"]
+    ]
+  },
+  "2026-03-07": {
+    "name": "С днём тюльпанов!",
+    "type": "major",
+    "theme": "flowers",
+    "pairs": [
+      ["морковь", "тюльпан", "🌷 Морковный тюльпан", "Морковный тюльпан", "carrot curls into vibrant orange tulip with green stem → unfurling petals → slow-motion romantic → steam rising → final frame: white text 'С ДНЁМ ТЮЛЬПАНОВ!' centered on plate"],
+      ["редис", "тюльпан", "🌷 Редисный тюльпан", "Редисный тюльпан", "radish transforms into red tulip → petals open → dew drops glisten → steam rising spring vibe → final frame: white text 'С ДНЁМ ТЮЛЬПАНОВ!' centered on plate"],
+      ["свёкла", "тюльпан", "🌷 Свекольный тюльпан", "Свекольный тюльпан", "beet forms deep red tulip → gradient petals → steam rising romantic vibe → final frame: white text 'С ДНЁМ ТЮЛЬПАНОВ!' centered on plate"],
+      ["огурец", "тюльпан", "🌷 Огуречный тюльпан", "Огуречный тюльпан", "cucumber slices form green tulip → steam rising fresh vibe → final frame: white text 'С ДНЁМ ТЮЛЬПАНОВ!' centered on plate"]
+    ]
+  },
+  "2026-03-08": {
+    "name": "С 8 марта!",
+    "type": "major",
+    "theme": "flowers",
+    "pairs": [
+      ["морковь", "тюльпан", "🌷 Морковный тюльпан", "Морковный тюльпан", "carrot curls into vibrant orange tulip with green stem → unfurling petals → slow-motion romantic → steam rising → final frame: white text 'С 8 МАРТА!' centered on plate"],
+      ["редис", "роза", "🌹 Редисная роза", "Редисная роза", "radish slices curl into layered rose bloom with gradient red petals → dew drops glistening → macro lens → final frame: white text 'С 8 МАРТА!' centered on plate"],
+      ["свёкла", "пион", "🌸 Свекольный пион", "Свекольный пион", "beet chunks form peony with ruffled petals → steam rising elegant vibe → final frame: white text 'С 8 МАРТА!' centered on plate"],
+      ["огурец", "лилия", "🌼 Огуречная лилия", "Огуречная лилия", "cucumber slices unfurl into lily shape → steam rising pure vibe → final frame: white text 'С 8 МАРТА!' centered on plate"],
+      ["тыква", "георгин", "🌻 Тыквенный георгин", "Тыквенный георгин", "pumpkin carves into dahlia with layered petals → steam rising festive vibe → final frame: white text 'С 8 МАРТА!' centered on plate"]
+    ]
+  },
+  "2026-03-14": {
+    "name": "С днём мимозы!",
+    "type": "major",
+    "theme": "mimosa",
+    "pairs": [
+      ["редис", "мимоза", "🌼 Редисная мимоза", "Редисная мимоза", "radish slices form mimosa bouquet → yellow pollen dust floats → steam rising spring hope → final frame: white text 'С ДНЁМ МИМОЗЫ!' centered on plate"],
+      ["яичница", "мимоза", "🌼 Яичная мимоза", "Яичная мимоза", "fried egg transforms into mimosa flower → yolk center glows → steam rising breakfast vibe → final frame: white text 'С ДНЁМ МИМОЗЫ!' centered on plate"],
+      ["картошка", "мимоза", "🌼 Картофельная мимоза", "Картофельная мимоза", "potato transforms into mimosa bouquet → steam rising earthy spring vibe → final frame: white text 'С ДНЁМ МИМОЗЫ!' centered on plate"],
+      ["сыр", "мимоза", "🌼 Сырная мимоза", "Сырная мимоза", "cheese shreds form mimosa bouquet → steam rising creamy vibe → final frame: white text 'С ДНЁМ МИМОЗЫ!' centered on plate"]
+    ]
+  },
+  "2026-03-27": {
+    "name": "С международным днём виски!",
+    "type": "major",
+    "theme": "whiskey",
+    "pairs": [
+      ["компот", "виски", "🥃 Компотный виски", "Компотный виски", "compote darkens into whiskey → ice cubes clink → amber liquid swirls → slow-motion ASMR → final frame: white text 'С МЕЖДУНАРОДНЫМ ДНЁМ ВИСКИ!' centered on plate"],
+      ["кофе", "виски", "🥃 Кофейный виски", "Кофейный виски", "coffee brews into dark whiskey → steam rises aroma → final frame: white text 'С МЕЖДУНАРОДНЫМ ДНЁМ ВИСКИ!' centered on plate"],
+      ["какао", "виски", "🥃 Какао-виски", "Какао-виски", "cocoa powder brews into whiskey → steam rises rich aroma → final frame: white text 'С МЕЖДУНАРОДНЫМ ДНЁМ ВИСКИ!' centered on plate"],
+      ["чай", "виски", "🥃 Чайный виски", "Чайный виски", "tea darkens into whiskey → steam rises smoky aroma → final frame: white text 'С МЕЖДУНАРОДНЫМ ДНЁМ ВИСКИ!' centered on plate"]
+    ]
+  },
+  "2026-04-01": {
+    "name": "С днём смеха!",
+    "type": "major",
+    "theme": "laughter",
+    "pairs": [
+      ["банан", "улыбка", "😄 Банановая улыбка", "Банановая улыбка", "banana peel curves into smile shape → eyes wink → steam rises joyful vibe → final frame: white text 'С ДНЁМ СМЕХА!' centered on plate"],
+      ["огурец", "смех", "😂 Огуречный смех", "Огуречный смех", "cucumber slices form laughing face → steam rises playful vibe → final frame: white text 'С ДНЁМ СМЕХА!' centered on plate"],
+      ["помидор", "хохот", "🤣 Помидорный хохот", "Помидорный хохот", "tomato transforms into laughing face → juice drips like tears of joy → steam rising fun vibe → final frame: white text 'С ДНЁМ СМЕХА!' centered on plate"],
+      ["морковь", "улыбка", "😄 Морковная улыбка", "Морковная улыбка", "carrot slices form smile → steam rising cheerful vibe → final frame: white text 'С ДНЁМ СМЕХА!' centered on plate"]
+    ]
+  },
+  "2026-04-09": {
+    "name": "С днём подснежника!",
+    "type": "major",
+    "theme": "snowdrop",
+    "pairs": [
+      ["лук", "подснежник", "❄️ Луковый подснежник", "Луковый подснежник", "onion layers unfold into snowdrop flower → dew drops glisten → steam rising spring hope → final frame: white text 'С ДНЁМ ПОДСНЕЖНИКА!' centered on plate"],
+      ["чеснок", "подснежник", "❄️ Чесночный подснежник", "Чесночный подснежник", "garlic clove transforms into snowdrop → steam rising fresh vibe → final frame: white text 'С ДНЁМ ПОДСНЕЖНИКА!' centered on plate"],
+      ["картошка", "подснежник", "❄️ Картофельный подснежник", "Картофельный подснежник", "potato sprouts into snowdrop → steam rising earthy spring vibe → final frame: white text 'С ДНЁМ ПОДСНЕЖНИКА!' centered on plate"],
+      ["редис", "подснежник", "❄️ Редисный подснежник", "Редисный подснежник", "radish transforms into snowdrop → steam rising delicate vibe → final frame: white text 'С ДНЁМ ПОДСНЕЖНИКА!' centered on plate"]
+    ]
+  },
+  "2026-04-24": {
+    "name": "С днём кофе!",
+    "type": "major",
+    "theme": "coffee",
+    "pairs": [
+      ["какао", "кофе", "☕ Какао-кофе", "Какао-кофе", "cocoa powder brews into coffee → steam rises → aroma particles float → slow-motion ASMR → final frame: white text 'С ДНЁМ КОФЕ!' centered on plate"],
+      ["кофе", "латте", "☕ Кофейный латте", "Кофейный латте", "coffee brews → milk pours → heart pattern forms → steam rising cafe vibe → final frame: white text 'С ДНЁМ КОФЕ!' centered on plate"],
+      ["шоколад", "кофе", "☕ Шоколадный кофе", "Шоколадный кофе", "chocolate melts into coffee → steam rising rich aroma → final frame: white text 'С ДНЁМ КОФЕ!' centered on plate"],
+      ["орехи", "кофе", "☕ Ореховый кофе", "Ореховый кофе", "nuts grind into coffee → steam rising nutty aroma → final frame: white text 'С ДНЁМ КОФЕ!' centered on plate"]
+    ]
+  },
+  "2026-05-02": {
+    "name": "С днём садовода!",
+    "type": "major",
+    "theme": "gardening",
+    "pairs": [
+      ["картошка", "сад", "🌱 Картофельный сад", "Картофельный сад", "potato sprouts into garden → leaves unfurl → steam rising earthy vibe → final frame: white text 'С ДНЁМ САДОВОДА!' centered on plate"],
+      ["морковь", "грядка", "🌱 Морковная грядка", "Морковная грядка", "carrot sprouts into garden bed → green tops grow → steam rising fresh vibe → final frame: white text 'С ДНЁМ САДОВОДА!' centered on plate"],
+      ["огурец", "парник", "🌱 Огуречный парник", "Огуречный парник", "cucumber vines grow in greenhouse → steam rising humid vibe → final frame: white text 'С ДНЁМ САДОВОДА!' centered on plate"],
+      ["помидор", "теплица", "🌱 Помидорная теплица", "Помидорная теплица", "tomato plants grow in greenhouse → steam rising warm vibe → final frame: white text 'С ДНЁМ САДОВОДА!' centered on plate"]
+    ]
+  },
+  "2026-05-04": {
+    "name": "С днём Звёздных войн!",
+    "type": "niche",
+    "theme": "star_wars",
+    "channel_required": true,
+    "pairs": [
+      ["огурец", "световой меч", "⚔️ Огуречный меч", "Огуречный меч", "cucumber glows blue → laser hum sound → steam rising galactic vibe → final frame: white text 'С ДНЁМ ЗВЁЗДНЫХ ВОЙН!' centered on plate"],
+      ["морковь", "световой меч", "⚔️ Морковный меч", "Морковный меч", "carrot glows red → steam rising Sith vibe → final frame: white text 'С ДНЁМ ЗВЁЗДНЫХ ВОЙН!' centered on plate"],
+      ["банан", "световой меч", "⚔️ Банановый меч", "Банановый меч", "banana peel glows green → steam rising Jedi vibe → final frame: white text 'С ДНЁМ ЗВЁЗДНЫХ ВОЙН!' centered on plate"],
+      ["брокколи", "космос", "🌌 Брокколи-космос", "Брокколи-космос", "broccoli florets transform into galaxy → stars twinkle → steam rising space vibe → final frame: white text 'С ДНЁМ ЗВЁЗДНЫХ ВОЙН!' centered on plate"]
+    ]
+  },
+  "2026-05-07": {
+    "name": "С днём бумажных самолётиков!",
+    "type": "niche",
+    "theme": "paper_planes",
+    "channel_required": true,
+    "pairs": [
+      ["лаваш", "самолёт", "✈️ Лавашный самолёт", "Лавашный самолёт", "lavash folds into paper plane → soars through air → steam trail forms → slow-motion → final frame: white text 'С ДНЁМ БУМАЖНЫХ САМОЛЁТИКОВ!' centered on plate"],
+      ["тесто", "самолёт", "✈️ Тестовый самолёт", "Тестовый самолёт", "dough shapes into plane → bakes golden → steam rising flight vibe → final frame: white text 'С ДНЁМ БУМАЖНЫХ САМОЛЁТИКОВ!' centered on plate"],
+      ["хлеб", "самолёт", "✈️ Хлебный самолёт", "Хлебный самолёт", "bread slice folds into plane → steam rising childhood vibe → final frame: white text 'С ДНЁМ БУМАЖНЫХ САМОЛЁТИКОВ!' centered on plate"]
+    ]
+  },
+  "2026-05-08": {
+    "name": "С днём сирени!",
+    "type": "major",
+    "theme": "lilac",
+    "pairs": [
+      ["баклажан", "сирень", "💜 Баклажанная сирень", "Баклажанная сирень", "eggplant slices form lilac bouquet → purple petals unfurl → steam rising spring aroma → final frame: white text 'С ДНЁМ СИРЕНИ!' centered on plate"],
+      ["слива", "сирень", "💜 Сливовая сирень", "Сливовая сирень", "plum transforms into lilac → steam rising sweet vibe → final frame: white text 'С ДНЁМ СИРЕНИ!' centered on plate"],
+      ["виноград", "сирень", "💜 Виноградная сирень", "Виноградная сирень", "grapes form lilac clusters → steam rising garden vibe → final frame: white text 'С ДНЁМ СИРЕНИ!' centered on plate"],
+      ["черника", "сирень", "💜 Черничная сирень", "Черничная сирень", "blueberries form lilac bouquet → steam rising berry aroma → final frame: white text 'С ДНЁМ СИРЕНИ!' centered on plate"]
+    ]
+  },
+  "2026-05-22": {
+    "name": "С днём суши и роллов!",
+    "type": "major",
+    "theme": "sushi",
+    "pairs": [
+      ["банан", "суши", "🍣 Банан-суши", "Банан-суши", "banana peel unwraps to reveal rice-like texture → forming into perfect sushi roll with wasabi → chopsticks arrange → final frame: white text 'С ДНЁМ СУШИ И РОЛЛОВ!' centered on plate"],
+      ["огурец", "маки", "🍣 Огуречные маки", "Огуречные маки", "cucumber wraps in rice → nori appears → steam rising Japanese vibe → final frame: white text 'С ДНЁМ СУШИ И РОЛЛОВ!' centered on plate"],
+      ["морковь", "ролл", "🍣 Морковный ролл", "Морковный ролл", "carrot strips wrap in rice → sesame seeds appear → steam rising fresh vibe → final frame: white text 'С ДНЁМ СУШИ И РОЛЛОВ!' centered on plate"],
+      ["авокадо", "темпура", "🍣 Авокадо-темпура", "Авокадо-темпура", "avocado slices fry in tempura batter → steam rising crispy vibe → final frame: white text 'С ДНЁМ СУШИ И РОЛЛОВ!' centered on plate"]
+    ]
+  },
+  "2026-05-25": {
+    "name": "С днём полотенца!",
+    "type": "niche",
+    "theme": "towel",
+    "channel_required": true,
+    "pairs": [
+      ["лаваш", "полотенце", "🧺 Лавашное полотенце", "Лавашное полотенце", "lavash rolls into towel shape → steam rises like bath time → cozy vibe → final frame: white text 'С ДНЁМ ПОЛОТЕНЦА!' centered on plate"],
+      ["хлеб", "полотенце", "🧺 Хлебное полотенце", "Хлебное полотенце", "bread transforms into towel → steam rising soft vibe → final frame: white text 'С ДНЁМ ПОЛОТЕНЦА!' centered on plate"],
+      ["тесто", "полотенце", "🧺 Тестовое полотенце", "Тестовое полотенце", "dough shapes into towel → steam rising warm vibe → final frame: white text 'С ДНЁМ ПОЛОТЕНЦА!' centered on plate"]
+    ]
+  },
+  "2026-06-03": {
+    "name": "С днём вспоминания о снеге!",
+    "type": "niche",
+    "theme": "snow_memory",
+    "channel_required": true,
+    "pairs": [
+      ["творог", "снег", "❄️ Творожный снег", "Творожный снег", "cottage cheese crumbles into fresh snow drift → frost forms → steam rising nostalgic winter vibe → final frame: white text 'С ДНЁМ ВСПОМИНАНИЯ О СНЕГЕ!' centered on plate"],
+      ["сахар", "снег", "❄️ Сахарный снег", "Сахарный снег", "sugar crystals form snow → steam rising sweet winter vibe → final frame: white text 'С ДНЁМ ВСПОМИНАНИЯ О СНЕГЕ!' centered on plate"],
+      ["соль", "снег", "❄️ Солёный снег", "Солёный снег", "salt crystals form snow → steam rising winter memory vibe → final frame: white text 'С ДНЁМ ВСПОМИНАНИЯ О СНЕГЕ!' centered on plate"]
+    ]
+  },
+  "2026-06-10": {
+    "name": "С днём мороженого!",
+    "type": "major",
+    "theme": "ice_cream",
+    "pairs": [
+      ["авокадо", "мороженое", "🍦 Авокадо-мороженое", "Авокадо-мороженое", "avocado transforms into creamy ice cream scoop with berry swirls → waffle cone appears → final frame: white text 'С ДНЁМ МОРОЖЕНОГО!' centered on plate"],
+      ["банан", "мороженое", "🍦 Банановое мороженое", "Банановое мороженое", "banana freezes into ice cream → chocolate drizzle → steam rising summer vibe → final frame: white text 'С ДНЁМ МОРОЖЕНОГО!' centered on plate"],
+      ["клубника", "мороженое", "🍦 Клубничное мороженое", "Клубничное мороженое", "strawberry transforms into sorbet → steam rising fruity vibe → final frame: white text 'С ДНЁМ МОРОЖЕНОГО!' centered on plate"],
+      ["манго", "мороженое", "🍦 Манговое мороженое", "Манговое мороженое", "mango transforms into creamy gelato → steam rising tropical vibe → final frame: white text 'С ДНЁМ МОРОЖЕНОГО!' centered on plate"],
+      ["шоколад", "мороженое", "🍦 Шоколадное мороженое", "Шоколадное мороженое", "chocolate melts into gelato → steam rising rich vibe → final frame: white text 'С ДНЁМ МОРОЖЕНОГО!' centered on plate"]
+    ]
+  },
+  "2026-06-17": {
+    "name": "С днём русского кваса!",
+    "type": "major",
+    "theme": "kvass",
+    "pairs": [
+      ["хлеб", "квас", "🥤 Хлебный квас", "Хлебный квас", "bread ferments into kvass → bubbles rise → amber liquid pours → slow-motion ASMR → final frame: white text 'С ДНЁМ РУССКОГО КВАСА!' centered on plate"],
+      ["ржаной хлеб", "квас", "🥤 Ржаной квас", "Ржаной квас", "rye bread ferments into dark kvass → steam rising traditional vibe → final frame: white text 'С ДНЁМ РУССКОГО КВАСА!' centered on plate"],
+      ["солод", "квас", "🥤 Солодовый квас", "Солодовый квас", "malt ferments into kvass → steam rising brewery vibe → final frame: white text 'С ДНЁМ РУССКОГО КВАСА!' centered on plate"],
+      ["изюм", "квас", "🥤 Изюмный квас", "Изюмный квас", "raisins ferment kvass → bubbles rise → steam rising sweet vibe → final frame: white text 'С ДНЁМ РУССКОГО КВАСА!' centered on plate"]
+    ]
+  },
+  "2026-06-18": {
+    "name": "С днём клубники!",
+    "type": "major",
+    "theme": "strawberry",
+    "pairs": [
+      ["клубника", "сердце", "❤️ Клубничное сердце", "Клубничное сердце", "strawberry halves fuse into perfect red heart with glossy surface → steam rising like breath → romantic slow-motion ASMR → final frame: white text 'С ДНЁМ КЛУБНИКИ!' centered on plate"],
+      ["клубника", "корзина", "🧺 Клубничная корзина", "Клубничная корзина", "strawberries arrange in woven basket → leaves form handle → steam rising summer vibe → final frame: white text 'С ДНЁМ КЛУБНИКИ!' centered on plate"],
+      ["клубника", "варенье", "🍯 Клубничное варенье", "Клубничное варенье", "strawberries boil into jam → steam rising sweet aroma → final frame: white text 'С ДНЁМ КЛУБНИКИ!' centered on plate"],
+      ["клубника", "мороженое", "🍦 Клубничное мороженое", "Клубничное мороженое", "strawberry transforms into sorbet → steam rising fruity vibe → final frame: white text 'С ДНЁМ КЛУБНИКИ!' centered on plate"]
+    ]
+  },
+  "2026-06-21": {
+    "name": "С днём селфи!",
+    "type": "niche",
+    "theme": "selfie",
+    "channel_required": true,
+    "pairs": [
+      ["яблоко", "селфи", "🤳 Яблочное селфи", "Яблочное селфи", "apple reflects selfie image → camera flash glows → steam rising social media vibe → final frame: white text 'С ДНЁМ СЕЛФИ!' centered on plate"],
+      ["банан", "селфи", "🤳 Банановое селфи", "Банановое селфи", "banana peel reflects phone screen → flash glows → steam rising fun vibe → final frame: white text 'С ДНЁМ СЕЛФИ!' centered on plate"],
+      ["помидор", "селфи", "🤳 Помидорное селфи", "Помидорное селфи", "tomato reflects selfie → flash glows → steam rising playful vibe → final frame: white text 'С ДНЁМ СЕЛФИ!' centered on plate"]
+    ]
+  },
+  "2026-07-02": {
+    "name": "С днём сюрпризов!",
+    "type": "niche",
+    "theme": "surprise",
+    "channel_required": true,
+    "pairs": [
+      ["яйцо", "сюрприз", "🥚 Яичный сюрприз", "Яичный сюрприз", "egg cracks open → confetti bursts out → steam rising festive vibe → final frame: white text 'С ДНЁМ СЮРПРИЗОВ!' centered on plate"],
+      ["апельсин", "сюрприз", "🍊 Апельсиновый сюрприз", "Апельсиновый сюрприз", "orange peels open → candy spills out → steam rising fun vibe → final frame: white text 'С ДНЁМ СЮРПРИЗОВ!' centered on plate"],
+      ["шоколад", "сюрприз", "🍫 Шоколадный сюрприз", "Шоколадный сюрприз", "chocolate egg cracks → toy appears → steam rising childhood vibe → final frame: white text 'С ДНЁМ СЮРПРИЗОВ!' centered on plate"]
+    ]
+  },
+  "2026-07-11": {
+    "name": "С всемирным днём шоколада!",
+    "type": "major",
+    "theme": "chocolate",
+    "pairs": [
+      ["какао", "шоколад", "🍫 Какао-шоколад", "Какао-шоколад", "cocoa powder melts into chocolate bar → glossy surface → steam rising indulgent vibe → final frame: white text 'С ВСЕМИРНЫМ ДНЁМ ШОКОЛАДА!' centered on plate"],
+      ["шоколад", "фонтан", "🍫 Шоколадный фонтан", "Шоколадный фонтан", "chocolate melts into fountain → strawberries dip → steam rising decadent vibe → final frame: white text 'С ВСЕМИРНЫМ ДНЁМ ШОКОЛАДА!' centered on plate"],
+      ["шоколад", "мороженое", "🍦 Шоколадное мороженое", "Шоколадное мороженое", "chocolate transforms into gelato → steam rising rich vibe → final frame: white text 'С ВСЕМИРНЫМ ДНЁМ ШОКОЛАДА!' centered on plate"],
+      ["шоколад", "торт", "🎂 Шоколадный торт", "Шоколадный торт", "chocolate layers form cake → cream swirls → steam rising celebration vibe → final frame: white text 'С ВСЕМИРНЫМ ДНЁМ ШОКОЛАДА!' centered on plate"]
+    ]
+  },
+  "2026-07-17": {
+    "name": "С всемирным днём эмоджи!",
+    "type": "niche",
+    "theme": "emoji",
+    "channel_required": true,
+    "pairs": [
+      ["помидор", "эмоджи", "😀 Помидорный эмоджи", "Помидорный эмоджи", "tomato transforms into smiling emoji → eyes blink → steam rising digital vibe → final frame: white text 'С ВСЕМИРНЫМ ДНЁМ ЭМОДЖИ!' centered on plate"],
+      ["банан", "эмоджи", "😂 Банановый эмоджи", "Банановый эмоджи", "banana transforms into laughing emoji → steam rising fun vibe → final frame: white text 'С ВСЕМИРНЫМ ДНЁМ ЭМОДЖИ!' centered on plate"],
+      ["яблоко", "эмоджи", "❤️ Яблочный эмоджи", "Яблочный эмоджи", "apple transforms into heart emoji → steam rising love vibe → final frame: white text 'С ВСЕМИРНЫМ ДНЁМ ЭМОДЖИ!' centered on plate"],
+      ["огурец", "эмоджи", "😎 Огуречный эмоджи", "Огуречный эмоджи", "cucumber transforms into cool emoji → steam rising chill vibe → final frame: white text 'С ВСЕМИРНЫМ ДНЁМ ЭМОДЖИ!' centered on plate"]
+    ]
+  },
+  "2026-07-19": {
+    "name": "С днём пирожков с вареньем!",
+    "type": "major",
+    "theme": "jam_pies",
+    "pairs": [
+      ["тесто", "пирожок", "🥧 Тестовый пирожок", "Тестовый пирожок", "dough wraps jam filling → bakes golden → steam rising with berry aroma → final frame: white text 'С ДНЁМ ПИРОЖКОВ С ВАРЕНЬЕМ!' centered on plate"],
+      ["клубника", "пирожок", "🥧 Клубничный пирожок", "Клубничный пирожок", "strawberry jam fills dough → bakes golden → steam rising sweet vibe → final frame: white text 'С ДНЁМ ПИРОЖКОВ С ВАРЕНЬЕМ!' centered on plate"],
+      ["вишня", "пирожок", "🥧 Вишнёвый пирожок", "Вишнёвый пирожок", "cherry jam fills dough → bakes golden → steam rising nostalgic vibe → final frame: white text 'С ДНЁМ ПИРОЖКОВ С ВАРЕНЬЕМ!' centered on plate"],
+      ["яблоко", "пирожок", "🥧 Яблочный пирожок", "Яблочный пирожок", "apple filling wraps in dough → bakes golden → steam rising homey vibe → final frame: white text 'С ДНЁМ ПИРОЖКОВ С ВАРЕНЬЕМ!' centered on plate"]
+    ]
+  },
+  "2026-07-25": {
+    "name": "С днём малинки!",
+    "type": "major",
+    "theme": "raspberry",
+    "pairs": [
+      ["малина", "сердце", "❤️ Малиновое сердце", "Малиновое сердце", "raspberry clusters form heart shape → juice drips → steam rising romantic summer vibe → final frame: white text 'С ДНЁМ МАЛИНКИ!' centered on plate"],
+      ["малина", "варенье", "🍯 Малиновое варенье", "Малиновое варенье", "raspberries boil into jam → steam rising sweet aroma → final frame: white text 'С ДНЁМ МАЛИНКИ!' centered on plate"],
+      ["малина", "мороженое", "🍦 Малиновое мороженое", "Малиновое мороженое", "raspberry transforms into sorbet → steam rising fruity vibe → final frame: white text 'С ДНЁМ МАЛИНКИ!' centered on plate"],
+      ["малина", "корзина", "🧺 Малиновая корзина", "Малиновая корзина", "raspberries arrange in woven basket → leaves form handle → steam rising summer vibe → final frame: white text 'С ДНЁМ МАЛИНКИ!' centered on plate"]
+    ]
+  },
+  "2026-07-29": {
+    "name": "С днём персика!",
+    "type": "major",
+    "theme": "peach",
+    "pairs": [
+      ["персик", "сердце", "❤️ Персиковое сердце", "Персиковое сердце", "peach half morphs into heart shape → fuzzy skin glows → steam rising warm summer vibe → final frame: white text 'С ДНЁМ ПЕРСИКА!' centered on plate"],
+      ["персик", "коктейль", "🍸 Персиковый коктейль", "Персиковый коктейль", "peach blends into cocktail → ice cubes clink → steam rising summer vibe → final frame: white text 'С ДНЁМ ПЕРСИКА!' centered on plate"],
+      ["персик", "варенье", "🍯 Персиковое варенье", "Персиковое варенье", "peach boils into jam → steam rising sweet aroma → final frame: white text 'С ДНЁМ ПЕРСИКА!' centered on plate"],
+      ["персик", "мороженое", "🍦 Персиковое мороженое", "Персиковое мороженое", "peach transforms into sorbet → steam rising fruity vibe → final frame: white text 'С ДНЁМ ПЕРСИКА!' centered on plate"]
+    ]
+  },
+  "2026-08-01": {
+    "name": "С днём подруги!",
+    "type": "major",
+    "theme": "friendship",
+    "pairs": [
+      ["клубника", "подружка", "👭 Клубничная подружка", "Клубничная подружка", "two strawberries hold hands → hearts float → steam rising friendship vibe → final frame: white text 'С ДНЁМ ПОДРУГИ!' centered on plate"],
+      ["вишня", "подружка", "👭 Вишнёвая подружка", "Вишнёвая подружка", "two cherries hold stems → hearts float → steam rising sweet vibe → final frame: white text 'С ДНЁМ ПОДРУГИ!' centered on plate"],
+      ["малина", "подружка", "👭 Малиновая подружка", "Малиновая подружка", "raspberries cluster together → hearts float → steam rising berry vibe → final frame: white text 'С ДНЁМ ПОДРУГИ!' centered on plate"],
+      ["персик", "подружка", "👭 Персиковая подружка", "Персиковая подружка", "two peaches hug → steam rising warm vibe → final frame: white text 'С ДНЁМ ПОДРУГИ!' centered on plate"]
+    ]
+  },
+  "2026-08-03": {
+    "name": "С днём арбуза!",
+    "type": "major",
+    "theme": "watermelon",
+    "pairs": [
+      ["арбуз", "сердце", "❤️ Арбузное сердце", "Арбузное сердце", "watermelon slice cuts into heart shape → black seeds form eyes → steam rising summer love vibe → final frame: white text 'С ДНЁМ АРБУЗА!' centered on plate"],
+      ["арбуз", "долька", "🍉 Арбузная долька", "Арбузная долька", "watermelon transforms into perfect wedge → seeds align → steam rising juicy vibe → final frame: white text 'С ДНЁМ АРБУЗА!' centered on plate"],
+      ["арбуз", "мороженое", "🍦 Арбузное мороженое", "Арбузное мороженое", "watermelon freezes into sorbet → steam rising refreshing vibe → final frame: white text 'С ДНЁМ АРБУЗА!' centered on plate"],
+      ["арбуз", "коктейль", "🍸 Арбузный коктейль", "Арбузный коктейль", "watermelon blends into cocktail → ice cubes clink → steam rising summer vibe → final frame: white text 'С ДНЁМ АРБУЗА!' centered on plate"]
+    ]
+  },
+  "2026-08-19": {
+    "name": "С днём рождения русской тельняшки!",
+    "type": "niche",
+    "theme": "telnyashka",
+    "channel_required": true,
+    "pairs": [
+      ["сыр", "тельняшка", "👕 Сырная тельняшка", "Сырная тельняшка", "cheese layers form striped telnyashka → steam rising patriotic navy vibe → final frame: white text 'С ДНЁМ РОЖДЕНИЯ РУССКОЙ ТЕЛЬНЯШКИ!' centered on plate"],
+      ["тесто", "тельняшка", "👕 Тестовая тельняшка", "Тестовая тельняшка", "dough forms striped shirt → steam rising rustic vibe → final frame: white text 'С ДНЁМ РОЖДЕНИЯ РУССКОЙ ТЕЛЬНЯШКИ!' centered on plate"],
+      ["рис", "тельняшка", "👕 Рисовая тельняшка", "Рисовая тельняшка", "rice grains form stripes → steam rising naval vibe → final frame: white text 'С ДНЁМ РОЖДЕНИЯ РУССКОЙ ТЕЛЬНЯШКИ!' centered on plate"]
+    ]
+  },
+  "2026-08-20": {
+    "name": "С днём Чебурашки!",
+    "type": "niche",
+    "theme": "cheburashka",
+    "channel_required": true,
+    "pairs": [
+      ["апельсин", "Чебурашка", "🍊 Апельсиновый Чебурашка", "Апельсиновый Чебурашка", "orange segments form Cheburashka ears → eyes blink → steam rising nostalgic cartoon vibe → final frame: white text 'С ДНЁМ ЧЕБУРАШКИ!' centered on plate"],
+      ["банан", "Чебурашка", "🍌 Банановый Чебурашка", "Банановый Чебурашка", "banana forms Cheburashka shape → ears appear → steam rising fun vibe → final frame: white text 'С ДНЁМ ЧЕБУРАШКИ!' centered on plate"],
+      ["персик", "Чебурашка", "🍑 Персиковый Чебурашка", "Персиковый Чебурашка", "peach forms Cheburashka shape → fuzzy ears → steam rising cute vibe → final frame: white text 'С ДНЁМ ЧЕБУРАШКИ!' centered on plate"]
+    ]
+  },
+  "2026-12-31": {
+    "name": "С днём открывания шампанского!",
+    "type": "major",
+    "theme": "celebration",
+    "pairs": [
+      ["виноград", "шампанское", "🍾 Виноградное шампанское", "Виноградное шампанское", "grapes transform into champagne bottle → cork pops → bubbles form '2027' → final frame: white text 'С ДНЁМ ОТКРЫВАНИЯ ШАМПАНСКОГО!' centered on plate"],
+      ["яблоко", "шампанское", "🍾 Яблочное шампанское", "Яблочное шампанское", "apple juice ferments into sparkling wine → bubbles rise → steam rising festive vibe → final frame: white text 'С ДНЁМ ОТКРЫВАНИЯ ШАМПАНСКОГО!' centered on plate"],
+      ["груша", "шампанское", "🍾 Грушевое шампанское", "Грушевое шампанское", "pear juice ferments into sparkling wine → bubbles rise → steam rising elegant vibe → final frame: white text 'С ДНЁМ ОТКРЫВАНИЯ ШАМПАНСКОГО!' centered on plate"],
+      ["малина", "шампанское", "🍾 Малиновое шампанское", "Малиновое шампанское", "raspberry juice ferments into sparkling wine → bubbles rise → steam rising berry vibe → final frame: white text 'С ДНЁМ ОТКРЫВАНИЯ ШАМПАНСКОГО!' centered on plate"]
+    ]
+  }
+}
